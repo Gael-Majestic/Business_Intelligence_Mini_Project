@@ -2,7 +2,7 @@
 
 [![CI](https://github.com/Gael-Majestic/Business_Intelligence_Mini_Project/actions/workflows/ci.yml/badge.svg)](https://github.com/Gael-Majestic/Business_Intelligence_Mini_Project/actions/workflows/ci.yml)
 
-Coursework for the DMS580S module (CPUT, 2026). The operational data of an online electronics
+Coursework for the DMS580S module (CPUT, 2024). The operational data of an online electronics
 retailer is held in two sources: MySQL for orders and MongoDB for customer activity. A Python ETL
 script extracts it, cleans it and loads it into a PostgreSQL warehouse with a star schema, which
 Metabase queries for dashboards.
