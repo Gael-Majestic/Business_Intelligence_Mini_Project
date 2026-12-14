@@ -1,5 +1,5 @@
 -- ============================================================
--- DMS580S Mini Project 2026
+-- DMS580S Mini Project 2024
 -- Domain: Online Electronics Retail
 -- OLTP System: MySQL
 -- ============================================================
