@@ -1,4 +1,4 @@
-# DMS580S Mini Project 2026 — BI Metadata Layer
+# DMS580S Mini Project 2024 — BI Metadata Layer
 ## Domain: Online Electronics Retail
 ---
 
