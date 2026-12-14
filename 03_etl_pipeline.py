@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-DMS580S Mini Project 2026 — ETL Pipeline
+DMS580S Mini Project 2024 — ETL Pipeline
 Domain: Online Electronics Retail
 
 Pipeline:
